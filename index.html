@@ -1,0 +1,547 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苑茂室內設計｜推廣提案</title>
+<style>
+  :root{
+    --bg:#F4F2EC;
+    --card:#FFFFFF;
+    --hero:#2B3E31;
+    --hero-ink:#F3F1E8;
+    --hero-line:rgba(243,241,232,.14);
+    --ink:#242B23;
+    --text:#41463E;
+    --muted:#7B7C70;
+    --line:#E3E0D4;
+    --oak:#A2733F;
+    --oak-soft:#F3EADD;
+    --green:#079B4B;
+    --green-soft:#E8F6EC;
+    --warn:#A85B26;
+    --warn-soft:#F8EEE2;
+    --shadow:0 1px 3px rgba(36,43,35,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#181A16;
+      --card:#22251F;
+      --hero:#243529;
+      --hero-ink:#EFEDE2;
+      --hero-line:rgba(239,237,226,.12);
+      --ink:#ECE9DE;
+      --text:#C6C4B8;
+      --muted:#8D8C7F;
+      --line:#34372E;
+      --oak:#CBA06C;
+      --oak-soft:#322B21;
+      --green:#35C979;
+      --green-soft:#1F2E24;
+      --warn:#D0915B;
+      --warn-soft:#332A20;
+      --shadow:0 1px 3px rgba(0,0,0,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#181A16;
+    --card:#22251F;
+    --hero:#243529;
+    --hero-ink:#EFEDE2;
+    --hero-line:rgba(239,237,226,.12);
+    --ink:#ECE9DE;
+    --text:#C6C4B8;
+    --muted:#8D8C7F;
+    --line:#34372E;
+    --oak:#CBA06C;
+    --oak-soft:#322B21;
+    --green:#35C979;
+    --green-soft:#1F2E24;
+    --warn:#D0915B;
+    --warn-soft:#332A20;
+    --shadow:0 1px 3px rgba(0,0,0,.3);
+  }
+  :root[data-theme="light"]{
+    --bg:#F4F2EC;
+    --card:#FFFFFF;
+    --hero:#2B3E31;
+    --hero-ink:#F3F1E8;
+    --hero-line:rgba(243,241,232,.14);
+    --ink:#242B23;
+    --text:#41463E;
+    --muted:#7B7C70;
+    --line:#E3E0D4;
+    --oak:#A2733F;
+    --oak-soft:#F3EADD;
+    --green:#079B4B;
+    --green-soft:#E8F6EC;
+    --warn:#A85B26;
+    --warn-soft:#F8EEE2;
+    --shadow:0 1px 3px rgba(36,43,35,.06);
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+    line-height:1.75;
+    font-size:16px;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:0 18px 56px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--hero);
+    color:var(--hero-ink);
+    border-radius:0 0 22px 22px;
+    padding:40px 24px 32px;
+    background-image:
+      linear-gradient(var(--hero-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--hero-line) 1px, transparent 1px);
+    background-size:56px 56px;
+    background-position:-8px -8px;
+  }
+  .hero-inner{max-width:584px;margin:0 auto}
+  .eyebrow{
+    font-size:12px;
+    letter-spacing:.18em;
+    color:var(--oak);
+    font-weight:600;
+    margin:0 0 14px;
+  }
+  .hero .eyebrow{color:#D9B37F}
+  h1{
+    font-size:30px;
+    line-height:1.35;
+    letter-spacing:.02em;
+    font-weight:800;
+    margin:0 0 16px;
+    text-wrap:balance;
+  }
+  .hero p{margin:0;font-size:15px;line-height:1.8;opacity:.85}
+  .hero .meta{
+    margin-top:22px;
+    padding-top:16px;
+    border-top:1px solid var(--hero-line);
+    font-size:12.5px;
+    letter-spacing:.06em;
+    opacity:.7;
+  }
+
+  /* ---------- sections ---------- */
+  section{margin-top:44px}
+  .sec-head{margin-bottom:18px}
+  h2{
+    font-size:21px;
+    letter-spacing:.03em;
+    color:var(--ink);
+    font-weight:800;
+    margin:6px 0 0;
+    text-wrap:balance;
+  }
+  .sec-head p{margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .stat{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 16px;
+    box-shadow:var(--shadow);
+  }
+  .stat b{
+    display:block;
+    font-size:24px;
+    font-weight:800;
+    color:var(--ink);
+    font-variant-numeric:tabular-nums;
+    letter-spacing:.01em;
+  }
+  .stat span{font-size:12.5px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chip{
+    font-size:13px;
+    padding:5px 12px;
+    border-radius:99px;
+    background:var(--oak-soft);
+    color:var(--oak);
+    font-weight:600;
+  }
+
+  /* ---------- callout ---------- */
+  .callout{
+    margin-top:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:4px solid var(--oak);
+    border-radius:12px;
+    padding:16px 18px;
+    box-shadow:var(--shadow);
+  }
+  .callout .tag{
+    font-size:12px;
+    letter-spacing:.14em;
+    font-weight:700;
+    color:var(--oak);
+    display:block;
+    margin-bottom:6px;
+  }
+  .callout p{margin:0;font-size:15.5px;color:var(--ink);font-weight:600;line-height:1.8}
+  .callout.g{border-left-color:var(--green)}
+  .callout.g .tag{color:var(--green)}
+  .callout.w{border-left-color:var(--warn)}
+  .callout.w .tag{color:var(--warn)}
+  .callout .sub{display:block;margin-top:6px;font-size:14px;font-weight:400;color:var(--text)}
+
+  /* ---------- action cards ---------- */
+  .action{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:20px;
+    box-shadow:var(--shadow);
+    margin-top:12px;
+  }
+  .action .top{display:flex;gap:14px;align-items:baseline}
+  .num{
+    font-size:26px;
+    font-weight:800;
+    color:var(--oak);
+    font-variant-numeric:tabular-nums;
+    line-height:1;
+    flex:none;
+  }
+  .action h3{
+    margin:0;
+    font-size:17px;
+    font-weight:700;
+    color:var(--ink);
+    letter-spacing:.02em;
+    line-height:1.5;
+  }
+  .action .why{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
+  .action ul{margin:12px 0 0;padding:0;list-style:none}
+  .action li{
+    position:relative;
+    padding-left:18px;
+    font-size:15px;
+    margin-top:8px;
+  }
+  .action li::before{
+    content:"";
+    position:absolute;
+    left:2px;top:.72em;
+    width:7px;height:7px;
+    border-radius:2px;
+    background:var(--oak);
+    opacity:.55;
+  }
+  .g-sec .num{color:var(--green)}
+  .g-sec .action li::before{background:var(--green)}
+  .g-sec .eyebrow{color:var(--green)}
+
+  /* ---------- LINE menu mock ---------- */
+  .menu-mock{
+    margin-top:14px;
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+    background:var(--card);
+    box-shadow:var(--shadow);
+  }
+  .menu-mock .bar{
+    background:var(--green);
+    color:#fff;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.08em;
+    padding:9px 16px;
+  }
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr 1fr}
+  .menu-grid div{
+    padding:20px 6px;
+    text-align:center;
+    font-size:13.5px;
+    font-weight:600;
+    color:var(--ink);
+    border-top:1px solid var(--line);
+    line-height:1.45;
+  }
+  .menu-grid div:nth-child(3n+2),.menu-grid div:nth-child(3n){border-left:1px solid var(--line)}
+  .menu-grid div:nth-child(-n+3){border-top:none}
+
+  /* ---------- point card ---------- */
+  .points{display:grid;gap:10px;margin-top:12px}
+  @media (min-width:520px){.points{grid-template-columns:1fr 1fr}}
+  .pcard{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 18px;
+    box-shadow:var(--shadow);
+  }
+  .pcard h4{
+    margin:0 0 10px;
+    font-size:13px;
+    letter-spacing:.12em;
+    color:var(--green);
+    font-weight:700;
+  }
+  .prow{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    font-size:14.5px;
+    padding:7px 0;
+    border-top:1px dashed var(--line);
+  }
+  .prow:first-of-type{border-top:none;padding-top:0}
+  .prow b{color:var(--green);font-weight:800;flex:none;font-variant-numeric:tabular-nums}
+
+  /* ---------- steps / next ---------- */
+  .steps{counter-reset:step;margin-top:12px;display:grid;gap:10px}
+  .step{
+    counter-increment:step;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 16px 14px 52px;
+    position:relative;
+    box-shadow:var(--shadow);
+    font-size:15px;
+  }
+  .step::before{
+    content:counter(step);
+    position:absolute;
+    left:16px;top:15px;
+    width:24px;height:24px;
+    border-radius:8px;
+    background:var(--green-soft);
+    color:var(--green);
+    font-weight:800;
+    font-size:13px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .step b{color:var(--ink)}
+  .step small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+  .oak-steps .step::before{background:var(--oak-soft);color:var(--oak)}
+
+  footer{
+    margin-top:52px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    font-size:12.5px;
+    color:var(--muted);
+    line-height:1.9;
+  }
+  @media (prefers-reduced-motion: no-preference){
+    html{scroll-behavior:smooth}
+  }
+</style>
+
+<div class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">苑茂室內設計 · 業務推廣提案 2026.07</p>
+    <h1>把十年好口碑，<br>放大成穩定案源</h1>
+    <p>苑茂的體質很好：深耕竹北十年、親子宅專長、客戶評價全是好評。問題只有一個——網路聲量跟實力完全不成比例。所以推廣的重點不是花錢打廣告，而是把既有的好口碑放大。</p>
+    <div class="meta">整理自官網 yuanmaodesign.com、100室內設計、Google 評價</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">現況快照</p>
+      <h2>手上已經有的牌</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10 年</b><span>2016 年成立，深耕竹北</span></div>
+      <div class="stat"><b>27 件</b><span>平台上架作品數</span></div>
+      <div class="stat"><b>7 則</b><span>Google 評價（全好評，但太少）</span></div>
+      <div class="stat"><b>3 區</b><span>新竹・竹北・桃園</span></div>
+    </div>
+    <div class="chips">
+      <span class="chip">親子宅專長</span>
+      <span class="chip">施工品質口碑</span>
+      <span class="chip">預售屋客變</span>
+      <span class="chip">老屋翻新</span>
+      <span class="chip">軟裝家具選品</span>
+    </div>
+    <div class="callout">
+      <span class="tag">一句話診斷</span>
+      <p>客人不是被廣告打中才下單，是做功課時反覆看到你、然後信任你。<span class="sub">室內設計是高單價、低頻率、決策期長的生意——先養信任，再談曝光。</span></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">PART 1 · 推廣業務</p>
+      <h2>五個行動，照優先順序做</h2>
+      <p>編號就是建議的執行順序：先做不花錢、報酬最高的。</p>
+    </div>
+
+    <div class="action">
+      <div class="top"><span class="num">1</span><h3>把 Google 評價補滿</h3></div>
+      <p class="why">竹科客群做功課第一步就是搜「竹北 室內設計」看星等和則數。十年公司只有 7 則，太可惜。</p>
+      <ul>
+        <li>建立 SOP：<b>交屋當天</b>設計師當面請屋主掃 QR code 留評價（當天滿意度最高）</li>
+        <li>目標一年內衝到 30 則以上，每一則都認真回覆</li>
+        <li>零成本，但直接拉高之後所有行銷的轉換率</li>
+      </ul>
+    </div>
+
+    <div class="action">
+      <div class="top"><span class="num">2</span><h3>吃住「竹北預售屋客變」這個入口</h3></div>
+      <p class="why">竹北就是預售屋交屋潮＋竹科雙薪家庭。客變做得好，後面整屋設計十之八九是你的。</p>
+      <ul>
+        <li>針對指標建案做「XX 建案客變攻略」文章或短影片——交屋前一兩年就會被準住戶瘋狂搜尋、在住戶群組轉傳</li>
+        <li>跟代銷、房仲建立轉介關係，把接觸點提早到買房那一刻</li>
+      </ul>
+    </div>
+
+    <div class="action">
+      <div class="top"><span class="num">3</span><h3>把「親子宅」打成品牌標籤</h3></div>
+      <p class="why">擅長親子空間是事實，但還沒說成一個別人搶不走的定位。竹科家庭的痛點就是小孩＋雙薪＋收納。</p>
+      <ul>
+        <li>作品集改用<b>屋主故事</b>包裝：這家人幾口、小孩幾歲、遇到什麼問題、設計怎麼解——不是只放美圖</li>
+        <li>內容往「會長大的房子」打：兒童房隨年齡變化、玩具收納、安全建材，媽媽社團轉傳力極強</li>
+      </ul>
+    </div>
+
+    <div class="action">
+      <div class="top"><span class="num">4</span><h3>短影片：完工開箱＋屋主現身</h3></div>
+      <p class="why">現在室內設計獲客效率最高的媒介，就是 IG Reels / YouTube 的完工宅開箱。</p>
+      <ul>
+        <li>一支手機拍「屋主帶你逛新家＋講當初最煩惱的點」，真實感比精修圖更帶諮詢</li>
+        <li>每月 2–4 支就好，重點是持續</li>
+      </ul>
+    </div>
+
+    <div class="action">
+      <div class="top"><span class="num">5</span><h3>平台曝光顧好基本盤</h3></div>
+      <p class="why">100室內設計、設計家、幸福空間是「做功課期」客人的必經之路。</p>
+      <ul>
+        <li>作品持續更新上架，資料保持最新</li>
+        <li>行有餘力投 TID 等獎項——官網已寫「國際獲獎團隊」，要有具體獎項頁撐住這句話</li>
+      </ul>
+    </div>
+
+    <div class="callout w">
+      <span class="tag">先不要做的事</span>
+      <p>暫緩大量投 FB / Google 廣告。<span class="sub">評價數和內容量不足時，廣告流量落地後轉換很差，等於花錢幫別人養市場。先把 1–4 做起來，半年後再考慮用廣告放大。</span></p>
+    </div>
+  </section>
+
+  <section class="g-sec">
+    <div class="sec-head">
+      <p class="eyebrow">PART 2 · LINE 官方帳號</p>
+      <h2>帳號已經有了，<br>缺的是開始營運</h2>
+      <p>官網上已掛 LINE（@yuanmao），接下來是讓它真的動起來。</p>
+    </div>
+
+    <div class="callout g">
+      <span class="tag">先修正一個觀念</span>
+      <p>集點卡是飲料店那種「高頻低單價」生意的工具，室內設計一輩子只做一兩次，照抄會沒人集。<span class="sub">解法：把點數從「消費集點」改成「行為集點」，重點放在老客最有價值的兩件事——轉介紹，和回購軟裝（苑茂剛好有軟裝選品服務，這是唯一可重複消費的鉤子）。</span></p>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px">
+      <h2 style="font-size:17px">基礎建置四步</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><b>申請認證帳號（藍盾）</b><small>可被 LINE 搜尋、可買官方加好友廣告，免費，用公司登記資料申請</small></div>
+      <div class="step"><b>設定圖文選單</b><small>下方六宮格，配置見下圖</small></div>
+      <div class="step"><b>加好友自動歡迎訊息</b><small>一句品牌介紹＋小誘因，例如回覆「規劃」送免費 30 分鐘線上諮詢、或竹北客變檢查清單 PDF</small></div>
+      <div class="step"><b>建好分眾標籤</b><small>潛在客／進行中／已完工屋主／廠商夥伴——LINE 按訊息量計價（每月免費 200 則），分眾決定費用和精準度</small></div>
+    </div>
+
+    <div class="menu-mock">
+      <div class="bar">圖文選單建議配置</div>
+      <div class="menu-grid">
+        <div>預約諮詢</div>
+        <div>作品集</div>
+        <div>服務流程<br>與費用</div>
+        <div>屋主<br>售後服務</div>
+        <div>會員集點</div>
+        <div>常見問題</div>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px">
+      <h2 style="font-size:17px">老客留存三招</h2>
+    </div>
+
+    <div class="action">
+      <div class="top"><span class="num">A</span><h3>交屋後自動關懷節奏</h3></div>
+      <ul>
+        <li>交屋滿月問候 → 半年「居家保養提醒」（矽利康、冷氣、除濕）→ 一年保固到期前主動回訪</li>
+        <li>用 LINE 的漸進式訊息可以半自動化，只推給「已完工屋主」分眾</li>
+      </ul>
+    </div>
+    <div class="action">
+      <div class="top"><span class="num">B</span><h3>舊客回娘家</h3></div>
+      <ul>
+        <li>軟裝選品、家具上新只推播給已完工屋主，附老客專屬折扣</li>
+        <li>這是讓老客持續打開你訊息的理由</li>
+      </ul>
+    </div>
+    <div class="action">
+      <div class="top"><span class="num">C</span><h3>轉介紹方案（最重要）</h3></div>
+      <ul>
+        <li>老客介紹親友來諮詢就給點、<b>成交送大禮</b>（軟裝金或家電）</li>
+        <li>室內設計成交案裡轉介紹佔比通常最高，獎勵值得給大方</li>
+      </ul>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px">
+      <h2 style="font-size:17px">集點卡・改造版設計</h2>
+      <p>用 LINE 內建集點卡（免費），一張卡同時服務「衝評價、轉介紹、軟裝回購」三個目標。</p>
+    </div>
+    <div class="points">
+      <div class="pcard">
+        <h4>這樣集點</h4>
+        <div class="prow"><span>完工交屋</span><b>+5 點</b></div>
+        <div class="prow"><span>填 Google 評價</span><b>+3 點</b></div>
+        <div class="prow"><span>介紹朋友加好友並諮詢</span><b>+5 點</b></div>
+        <div class="prow"><span>參加說明會／講座</span><b>+2 點</b></div>
+      </div>
+      <div class="pcard">
+        <h4>這樣兌換</h4>
+        <div class="prow"><span>居家健檢服務</span><b>兌換</b></div>
+        <div class="prow"><span>居家清潔一次</span><b>兌換</b></div>
+        <div class="prow"><span>軟裝選品折價券</span><b>兌換</b></div>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px">
+      <h2 style="font-size:17px">好友從哪裡來</h2>
+      <p>LINE 好友不會自己長出來，每個接觸點都要導流：</p>
+    </div>
+    <div class="chips">
+      <span class="chip" style="background:var(--green-soft);color:var(--green)">官網浮動按鈕</span>
+      <span class="chip" style="background:var(--green-soft);color:var(--green)">FB / IG 貼文導流</span>
+      <span class="chip" style="background:var(--green-soft);color:var(--green)">名片 QR code</span>
+      <span class="chip" style="background:var(--green-soft);color:var(--green)">工地圍籬帆布</span>
+      <span class="chip" style="background:var(--green-soft);color:var(--green)">交屋禮盒卡片</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <p class="eyebrow">下一步</p>
+      <h2>這三件事，本週就能開始</h2>
+    </div>
+    <div class="steps oak-steps">
+      <div class="step"><b>訂下「交屋日評價 SOP」</b><small>做一張評價 QR code 桌卡，下一個交屋日就用</small></div>
+      <div class="step"><b>LINE 圖文選單＋歡迎訊息上線</b><small>照上面的六宮格配置，半天可完成</small></div>
+      <div class="step"><b>定案轉介紹獎勵規則</b><small>決定「介紹成交送什麼」，寫成一張圖發給所有老客戶</small></div>
+    </div>
+  </section>
+
+  <footer>
+    本提案由 Ted 整理｜資料來源：苑茂官網、100室內設計平台、Google 評價（2026.07）<br>
+    細部執行（圖文選單文案、轉介紹規則、客變攻略內容企劃）可再往下展開。
+  </footer>
+
+</div>
